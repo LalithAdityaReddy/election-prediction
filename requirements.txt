@@ -1,0 +1,12 @@
+streamlit==1.28.1
+pandas==2.0.3
+numpy==1.24.3
+scikit-learn==1.3.0
+vaderSentiment==3.3.2
+requests==2.31.0
+beautifulsoup4==4.12.2
+altair==5.1.2
+sqlite3
+tweepy==4.14.0
+snscrape==0.7.0.20230622
+python-dotenv==1.0.0

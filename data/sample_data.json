@@ -1,0 +1,42 @@
+[
+  {
+    "text": "BJP's infrastructure development is impressive and transforming rural areas",
+    "party": "BJP",
+    "sentiment": "positive",
+    "sentiment_score": 0.8,
+    "source": "twitter",
+    "timestamp": "2024-01-15T10:30:00Z"
+  },
+  {
+    "text": "Congress needs better economic policies to address current challenges",
+    "party": "Congress",
+    "sentiment": "neutral",
+    "sentiment_score": -0.2,
+    "source": "news",
+    "timestamp": "2024-01-15T11:15:00Z"
+  },
+  {
+    "text": "AAP's education reforms are working well in Delhi schools",
+    "party": "AAP",
+    "sentiment": "positive",
+    "sentiment_score": 0.6,
+    "source": "twitter",
+    "timestamp": "2024-01-15T12:00:00Z"
+  },
+  {
+    "text": "Current government's digital initiatives are beneficial for citizens",
+    "party": "BJP",
+    "sentiment": "positive",
+    "sentiment_score": 0.7,
+    "source": "news",
+    "timestamp": "2024-01-15T13:45:00Z"
+  },
+  {
+    "text": "Opposition should focus on constructive criticism rather than protests",
+    "party": "Congress",
+    "sentiment": "neutral",
+    "sentiment_score": 0.1,
+    "source": "social_media",
+    "timestamp": "2024-01-15T14:30:00Z"
+  }
+]
